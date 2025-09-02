@@ -1,0 +1,79 @@
+/* Style général */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+  padding: 40px;
+}
+
+/* 1. Transition sur un bouton */
+.btn {
+  padding: 12px 25px;
+  background: royalblue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.4s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background: tomato;
+  transform: scale(1.1);
+}
+
+/* 2. Rotation infinie */
+/*.rotate {
+  margin-top: 20px;
+  animation: tourner 5s linear infinite;
+}
+@keyframes tourner {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}*/
+
+.image-rotation {
+  width: 500px; /* taille de l'image */
+  opacity: 0; /* invisible au départ */
+  transform: rotate(-180deg); /* commence en rotation */
+  animation: fadeRotate 2s ease forwards; /* applique l’animation */
+  animation: fadeRotate 2s ease-in-out infinite alternate;/* animation infinie(recommence en boucle) */
+}
+
+@keyframes fadeRotate {
+  0% {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0.5); /* invisible et petit */
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1); /* visible et normal */
+  }
+}
+
+
+/* 3. Pulsation */
+.pulse {
+  width: 100px;
+  height: 100px;
+  background: rgb(232, 91, 119);
+  border-radius: 50%;
+  margin: 20px auto;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+/* 4. Texte animé (va et vient) */
+.text-anim {
+  font-size: 30px;
+  color: #333;
+  animation: bouger 3s ease-in-out infinite alternate;
+}
+@keyframes bouger {
+  from { letter-spacing: 10px; color: royalblue; }
+  to { letter-spacing: 20px; color: darkorange; }
+}
