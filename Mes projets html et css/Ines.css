@@ -1,0 +1,249 @@
+
+a{color:black;
+background:white;
+text-decoration: none; /*retirer le souligner*/
+background:linear-gradient(#8e86b5,#16793c);
+font-family: manrope;}
+
+.ma_classe
+{color:#02040e;text-align: center;text-decoration: underline;}
+
+img:hover{opacity: 0,5;}
+
+
+.grand-texte
+{font-size: xx-large;}
+/* permet de souligner les titres*/
+.style_perso
+{text-decoration:underline;}
+p
+{font-family: Arial;} /*inserer une police*/
+
+h1,h2 
+{font-size: 3.5em;
+color:#455296;
+font-family:montserrat,sans-serif;
+text-align: center;
+background: hsl(240, 18%, 83%);} 
+
+p,
+li
+{font-size: 1.1em;
+color:wheat;
+background:#1c1c2c;
+border-bottom: 1px #8e86b5;
+border-right: 1px #8e86b5;} 
+
+.entete,
+.pied-de-page{ background-color: white;}
+
+.cta
+{background: linear-gradient(#8e86b5,#acaeed);
+color: white;
+border-radius: 50px;
+padding: 20px 30px;}
+
+a:hover{text-decoration: underline;} /*mettre un texte en survol*/
+
+.lien-icone:hover{opacity: 0,5;}
+
+.lien-icone{margin-left: 30px;}
+
+.cta:hover{
+    background:linear-gradient(#696484,#8788ba); /*mettre en degrader*/
+text-decoration: none;}
+
+
+.carre-contenu h2{
+    border-right: 1px solid #8e86b5;
+    border-bottom: 1px solid #8e86b5;
+    padding: 50px;
+margin-bottom: 80px;}
+
+    .carre-contenu h2 {margin-top: 30px;}
+    .carre-contenu ul{margin-top: 30px;}
+.carre-contenu+div{text-align: center;}
+
+.perso 
+{color: rgb(12, 175, 47);}
+
+.element3 {color: red;}
+
+body{font-family: monrope,sans-serif;
+font-size: 1em;
+background-color:#cfcfd8;
+color:black; /*couleur du texte*/
+background-image: url(amis.jpg); 
+background-attachment: fixed;
+background-size: cover;
+background-position:top right;}
+h{color:violet;
+background:burlywood}
+
+em{color: #a5b4fc; font-style: normal;}
+
+.image{width:20% ;
+height: auto;} /*pour determiner la hauteur de l'element*/
+
+/*style qui s'applique au header et footer*/
+header,footer{background-color: rgb(209, 236, 240);
+padding:20px 50px 20px 50px ;}
+
+footer,nav{display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;}
+
+/*style qui s'applique a la barre de navigation*/
+nav{width: 80%; /*pour determiner la largeur de l'element*/
+margin: 0 auto; /*permet de determiner la marge exterieur.ici auto permet de centrer*/
+}
+
+nav a {margin-left: 30px;}
+
+* {
+    margin: 0;
+
+}
+
+section{padding: 80px;} /*creer une marge interieur*/
+
+.a-propos-main {
+    width: 50%; 
+    margin: auto; /*centrer le contenu de la page*/
+}
+
+.accueil-photo {background-color: white;
+padding: 80%;}
+
+.accueil-photo ,h2{color: #242424;
+text-align: center;
+margin-bottom: 15px;}
+
+.accueil-photo,div {display: flex; /*permet d'aligner les elements*/
+flex-direction: row; /*permet d'organiser les elements sur une meme ligne*/
+gap: 15px; /*permet de creer des espacements entre les elements*/
+justify-content: center; /*permet d'alignement au centre des elements*/
+margin-bottom: 15px;}
+
+.a-propos-introduction{
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    align-items: center; /*permet de changer l'alignement sur axe secondaire*/
+    margin: auto;
+}
+/*CONCERNANT LE PORTFOLIO*/
+.grid-paysage{
+    display: grid;
+    grid-template-columns: 1fr,1fr,1fr;
+    grid-template-rows: 300px 300px 300px;
+    gap: 15px;}
+
+.grip-portrait{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 300px 300px 300px;
+    gap: 10px;}
+
+    .portfolio-section-photos{
+        background-color:white; }
+
+        .portfolio-section-photos,h2{
+            color: black;
+            background-color:white;
+            margin-bottom: 80px;}
+
+.grid-paysage img,.grip-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;}
+
+    .lien-conteneur-photo{position:relative;}
+
+    .lien-conteneur-photo:hover  .photo-hover{display: flex;}
+
+    .photo-hover{
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        font-size: 1.5em;
+        color: white;
+        background-color: rgba(0,0,0,0,7);
+        display: none;
+    }
+
+/*concernant les tableau*/
+
+table{
+    color: white;
+    text-align: center;
+    width: 100%;
+    border-collapse: collapse;
+margin: auto;
+background-color: #455296;}
+
+    td,th{
+        padding: 20px;
+        border: 1px solid #030c3b};
+    
+        td{padding: 50%;}
+
+        h2{margin-bottom: 50%;}
+
+        h1,h2{text-align: center;}
+
+/*concernant les formulaires*/        
+form{
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+    margin: auto;
+    color: white;
+    margin-top: 30px; 
+    }
+    
+    .form-nom-email{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    }
+    input,textarea{padding: 15px;
+        border-radius: 3px;
+        border: none;
+        background-color: white;
+    }
+    
+    label{margin-bottom: 10px;
+    color: #02040e;}
+    
+    input[type="submit"]{
+    width: 200px;
+    margin: auto;
+    margin-top: 30px;
+    color:red;
+    }
+    
+    legend{background-color:#455296;}
+   
+    fieldset
+    {background-color:#c5b5bc;
+    border-radius: 10px;
+    }
+    
+
+
+    
+
+
+
+
+
+
+
+

@@ -1,0 +1,240 @@
+
+body{
+    background-color: #f0f0f0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+html{
+    scroll-behavior: smooth; /* Ajoute un défilement fluide pour les ancres */
+}
+
+ul{
+    list-style: none;
+    padding: 5px;
+    color: #444;
+    font-weight: bold;
+    font-style: italic;
+}
+
+img{
+    width: 300px;
+    height: auto;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+img:hover{
+    transform: scale(1.1)
+}
+
+header{
+    background-color: #3b82f6;
+    padding: 35px 0;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.carte{
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+}
+
+.carte p{
+    font-style: italic;
+}
+
+.carte h2{
+    font-size: 35px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: #444;
+}
+
+.carte h1{
+    color: #444;
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu a:hover{
+    background-color: #444;
+    color:#3b82f6;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: #444;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition:background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.logo:hover{
+    color: #3b82f6;
+    transform: scale(1.2);
+    background-color: #444;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px){
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+.projets{
+    width: 90%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.projets h2{
+    font-size: 45px;
+    margin-bottom: 30px;
+    color: #333;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+}
+
+.grille{
+  display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.projet{
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projet:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.projet img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.projet img:hover{
+    transform: scale(1.05);
+}
+
+.projet h3{
+    font-size: 24px;
+    color: #3b82f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 0;
+}
+
+@media screen and (max-width: 768px){
+    .projet{
+        width: 80%;
+    }
+}
+
+.todo-section{
+    background-color: white;
+    width: 85%;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.todo-section h2{
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #444;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#task-input{
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+#add-btn{
+    padding: 10px 15px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#add-btn:hover{
+    background-color: #444;
+}
+
+#task-list{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#task-list li{
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn{
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.delete-btn:hover{
+    background-color: #cc0000;
+}

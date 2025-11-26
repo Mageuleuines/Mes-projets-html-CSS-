@@ -1,0 +1,91 @@
+
+/* concernant login facebook */
+
+body{
+    margin: 0;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+}
+
+.block1{
+    flex: 1;
+    padding-right: 40px;
+}
+
+.block1 h1{
+    color: #1877f2;
+    font-size: 45px;
+    margin: 0;
+}
+
+.block1 p{
+    margin-top: 10px;
+    font-size: 18px;
+    color: #1c1e21;
+}
+
+.block2{
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 200px;
+}
+
+.block2 form{
+    display: flex;
+    flex-direction: column;
+}
+
+.block2 input{
+    margin: 8px 0;
+    padding: 12px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.block2 button{
+    background-color: #1877f2;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.block2 button:hover{
+    background-color: #166fe5;
+}
+
+.compte{
+    background-color: #42b72a;
+    margin-top: 10px;
+}
+
+.compte:hover{
+    background-color: #363636;
+}
+
+
+.block2 a{
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: 14px;
+}
